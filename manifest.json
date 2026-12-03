@@ -1,0 +1,19 @@
+{
+  "name": "Protocolo PARE — Defesa contra Voz Clonada",
+  "short_name": "Protocolo PARE",
+  "description": "Mini jogo interativo para treinar famílias e empresas contra golpes de voz clonada por IA. Por Victor Alves.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070a",
+  "theme_color": "#05070a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "logo.gif",
+      "sizes": "512x512",
+      "type": "image/gif",
+      "purpose": "any"
+    }
+  ]
+}
